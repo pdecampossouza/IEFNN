@@ -1,13 +1,17 @@
-# IEFNN — Interpretable Evolving Fuzzy Neural Network
+# 🧠 IEFNN — Interpretable Evolving Fuzzy Neural Network
 
-**Educational Python implementation · Interpretability Playground · v0.2.0**
+### ε-Completeness · Distinguishability · Simplicity
 
-Companion demonstration to Paulo Vitor Campos de Souza and Alisson Marques da Silva, “IEFNN: Interpretable Evolving Neuro-Fuzzy Learning with ε-Completeness, Distinguishability, and Simplicity,” *IEEE Access*, 2026. [Read the paper](https://doi.org/10.1109/ACCESS.2026.3757206).
+**Explainable online learning under concept drift**
 
-IEFNN couples data-driven Gaussian premises, a weighted null-unineuron, incremental feature relevance, and recursive consequent learning. The central goal of this demo is to make the evolution of the fuzzy knowledge base inspectable, rather than to maximize benchmark accuracy.
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Version](https://img.shields.io/badge/version-0.2.0-26867A)](CHANGELOG.md)
+[![IEEE Access](https://img.shields.io/badge/IEEE%20Access-2026-00629B)](https://doi.org/10.1109/ACCESS.2026.3757206)
+[![Streamlit](https://img.shields.io/badge/Playground-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](app.py)
 
-> **Scope:** This is an independent educational reconstruction based on the published equations and historical method references, not the original experimental source code. It uses a new synthetic stream, not Agrawal, and does not reproduce the benchmark tables. Figures and metrics below come from the bundled demo run.
+Welcome! This repository presents an **educational Python implementation** of IEFNN, an evolving neuro-fuzzy architecture for binary classification in nonstationary data streams. It combines autonomous data-driven fuzzification, interpretable fuzzy rules, adaptive feature relevance and recursive learning.
 
+The main objective is to make the evolution of fuzzy knowledge inspectable: **what the model learns, how its rules change, and how those rules contribute to individual decisions.**
 ## Quick start
 
 Python 3.10+ recommended. The core requires only NumPy; the CLI plots require Matplotlib. No data downloads are needed.
