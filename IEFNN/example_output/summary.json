@@ -1,0 +1,79 @@
+{
+  "seed": 42,
+  "drift": "gradual",
+  "n": 1800,
+  "bootstrap": 300,
+  "evaluated": 1500,
+  "accuracy": 0.924,
+  "final_rules": 8,
+  "final_diagnostics": {
+    "t": 1799,
+    "rolling_accuracy": 0.97,
+    "cumulative_accuracy": 0.924,
+    "coverage": 1.0,
+    "overlap": 0.0,
+    "min_distance": 0.5604535079698578,
+    "rules": 8,
+    "budget_occupancy": 1.0,
+    "weight_sensor_A": 0.0029982313793350916,
+    "weight_sensor_B": 0.999999999924464,
+    "weight_noise": 0.0
+  },
+  "events": {
+    "birth": 491,
+    "prune": 135,
+    "dilate": 29,
+    "merge": 348
+  },
+  "online_events": {
+    "birth": 430,
+    "merge": 348,
+    "dilate": 11,
+    "prune": 82
+  },
+  "confusion": [
+    [
+      700,
+      58
+    ],
+    [
+      56,
+      686
+    ]
+  ],
+  "overlap_conditioned_confusion": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "overlap_conditioned_errors": 0,
+  "epsilon": 0.1,
+  "tau_d": 0.5,
+  "max_rules": 8,
+  "sigma0": 0.75,
+  "scaler_mean": [
+    0.018979553873962083,
+    -0.08432755168504118,
+    -0.011619476090018637
+  ],
+  "scaler_scale": [
+    1.6622667202148775,
+    1.5942230144044514,
+    0.4272551298784389
+  ],
+  "region": [
+    720.0,
+    1080.0
+  ],
+  "checkpoint_every": 10,
+  "feature_names": [
+    "sensor_A",
+    "sensor_B",
+    "noise"
+  ]
+}
