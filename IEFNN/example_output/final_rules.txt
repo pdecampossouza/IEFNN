@@ -1,8 +1,0 @@
-R9: IF sensor_B is Gaussian(center=1.696, sigma=2.262, impact=1.000) THEN consequent coefficients=[0.0955, 0.2719] (dominant class 1)
-R14: IF sensor_B is Gaussian(center=-1.619, sigma=0.663, impact=1.000) THEN consequent coefficients=[0.9551, -0.6849] (dominant class 0)
-R37: IF sensor_B is Gaussian(center=-1.603, sigma=0.456, impact=1.000) THEN consequent coefficients=[-0.5581, 0.5891] (dominant class 1)
-R179: IF sensor_B is Gaussian(center=3.400, sigma=0.951, impact=1.000) THEN consequent coefficients=[-0.2345, 0.4923] (dominant class 1)
-R180: IF sensor_B is Gaussian(center=3.350, sigma=0.900, impact=1.000) THEN consequent coefficients=[0.0075, 0.0673] (dominant class 1)
-R220: IF sensor_B is Gaussian(center=3.410, sigma=0.903, impact=1.000) THEN consequent coefficients=[-0.2070, 0.3428] (dominant class 1)
-R230: IF sensor_B is Gaussian(center=-1.565, sigma=0.768, impact=1.000) THEN consequent coefficients=[0.5850, -0.3901] (dominant class 0)
-R410: IF sensor_B is Gaussian(center=-1.442, sigma=1.026, impact=1.000) THEN consequent coefficients=[0.1463, 0.0140] (dominant class 0)
